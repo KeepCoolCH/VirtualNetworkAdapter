@@ -3,12 +3,12 @@
 <plist version="1.0">
 <dict>
   <key>Label</key>
-  <string>com.VirtualNetworkAdapter.NetworkHelper</string>
+  <string>com.VirtualNetworkAdapter.NetworkService</string>
   <key>BundleProgram</key>
   <string>Contents/MacOS/NetworkHelper</string>
   <key>MachServices</key>
   <dict>
-    <key>com.VirtualNetworkAdapter.NetworkHelper</key>
+    <key>com.VirtualNetworkAdapter.NetworkService</key>
     <true/>
   </dict>
   <key>AssociatedBundleIdentifiers</key>

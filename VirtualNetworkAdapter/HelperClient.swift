@@ -81,13 +81,13 @@ struct HelperSettings: View {
         changing = false
       }
       do {
+        guard HelperClient.trustedBuild else {
+          throw Problem("A signed release build is required.")
+        }
         if !installing {
           guard !inUse else { return }
           try await HelperClient.service.unregister()
         } else {
-          guard HelperClient.trustedBuild else {
-            throw Problem("A signed release build is required.")
-          }
           try HelperClient.service.register()
         }
       } catch {

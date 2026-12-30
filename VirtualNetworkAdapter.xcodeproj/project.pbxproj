@@ -5,28 +5,6 @@
 	};
 	objectVersion = 56;
 	objects = {
-		C00000000000000000000001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkService.swift; sourceTree = "<group>"; };
-		C00000000000000000000002 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkHelper.swift; sourceTree = "<group>"; };
-		C00000000000000000000003 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HelperClient.swift; sourceTree = "<group>"; };
-		C00000000000000000000004 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = com.VirtualNetworkAdapter.NetworkHelper.plist; sourceTree = "<group>"; };
-		C00000000000000000000005 = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; path = NetworkHelper; sourceTree = BUILT_PRODUCTS_DIR; };
-		C00000000000000000000006 = {isa = PBXBuildFile; fileRef = C00000000000000000000001; };
-		C00000000000000000000007 = {isa = PBXBuildFile; fileRef = C00000000000000000000003; };
-		C00000000000000000000008 = {isa = PBXBuildFile; fileRef = C00000000000000000000001; };
-		C00000000000000000000009 = {isa = PBXBuildFile; fileRef = C00000000000000000000002; };
-		C00000000000000000000010 = {isa = PBXBuildFile; fileRef = A00000000000000000000009; };
-		C00000000000000000000011 = {isa = PBXBuildFile; fileRef = A00000000000000000000031; };
-		C00000000000000000000012 = {isa = PBXBuildFile; fileRef = C00000000000000000000004; };
-		C00000000000000000000013 = {isa = PBXBuildFile; fileRef = C00000000000000000000005; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
-		C00000000000000000000014 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (C00000000000000000000008,C00000000000000000000009,C00000000000000000000010,C00000000000000000000011,); runOnlyForDeploymentPostprocessing = 0; };
-		C00000000000000000000015 = {isa = PBXCopyFilesBuildPhase; buildActionMask = 2147483647; dstPath = ""; dstSubfolderSpec = 6; files = (C00000000000000000000013,); name = "Embed Network Helper"; runOnlyForDeploymentPostprocessing = 0; };
-		C00000000000000000000016 = {isa = PBXCopyFilesBuildPhase; buildActionMask = 2147483647; dstPath = "Contents/Library/LaunchDaemons"; dstSubfolderSpec = 1; files = (C00000000000000000000012,); name = "Embed Launch Daemon"; runOnlyForDeploymentPostprocessing = 0; };
-		C00000000000000000000017 = {isa = PBXNativeTarget; buildConfigurationList = C00000000000000000000018; buildPhases = (C00000000000000000000014,); buildRules = (); dependencies = (); name = NetworkHelper; productName = NetworkHelper; productReference = C00000000000000000000005; productType = "com.apple.product-type.tool"; };
-		C00000000000000000000018 = {isa = XCConfigurationList; buildConfigurations = (C00000000000000000000019,C00000000000000000000020,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
-		C00000000000000000000019 = {isa = XCBuildConfiguration; buildSettings = {PRODUCT_NAME = NetworkHelper; PRODUCT_BUNDLE_IDENTIFIER = com.VirtualNetworkAdapter.NetworkHelper; CREATE_INFOPLIST_SECTION_IN_BINARY = YES; GENERATE_INFOPLIST_FILE = YES; SKIP_INSTALL = YES; CODE_SIGN_STYLE = Automatic; CODE_SIGN_IDENTITY = "Apple Development"; DEVELOPMENT_TEAM = RYPSKH8HG5; CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO; ENABLE_HARDENED_RUNTIME = YES; SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) NETWORK_HELPER"; SWIFT_OBJC_BRIDGING_HEADER = VirtualNetworkAdapter/PacketCapture.h; OTHER_LDFLAGS = "-lpcap"; }; name = Debug; };
-		C00000000000000000000020 = {isa = XCBuildConfiguration; buildSettings = {PRODUCT_NAME = NetworkHelper; PRODUCT_BUNDLE_IDENTIFIER = com.VirtualNetworkAdapter.NetworkHelper; CREATE_INFOPLIST_SECTION_IN_BINARY = YES; GENERATE_INFOPLIST_FILE = YES; SKIP_INSTALL = YES; CODE_SIGN_STYLE = Automatic; CODE_SIGN_IDENTITY = "Apple Development"; DEVELOPMENT_TEAM = RYPSKH8HG5; CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO; ENABLE_HARDENED_RUNTIME = YES; SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) NETWORK_HELPER"; SWIFT_OBJC_BRIDGING_HEADER = VirtualNetworkAdapter/PacketCapture.h; OTHER_LDFLAGS = "-lpcap"; }; name = Release; };
-		C00000000000000000000021 = {isa = PBXContainerItemProxy; containerPortal = A00000000000000000000001; proxyType = 1; remoteGlobalIDString = C00000000000000000000017; remoteInfo = NetworkHelper; };
-		C00000000000000000000022 = {isa = PBXTargetDependency; target = C00000000000000000000017; targetProxy = C00000000000000000000021; };
 
 /* Begin PBXBuildFile section */
 		A00000000000000000000015 /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000008 /* App.swift */; };
@@ -36,7 +14,50 @@
 		A00000000000000000000032 /* DHCP.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000031 /* DHCP.swift */; };
 		A00000000000000000000035 /* AppUpdate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000034 /* AppUpdate.swift */; };
 		A00000000000000000000037 /* AppUpdateController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000036 /* AppUpdateController.swift */; };
+		C00000000000000000000006 /* NetworkService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000001 /* NetworkService.swift */; };
+		C00000000000000000000007 /* HelperClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000003 /* HelperClient.swift */; };
+		C00000000000000000000008 /* NetworkService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000001 /* NetworkService.swift */; };
+		C00000000000000000000009 /* NetworkHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000002 /* NetworkHelper.swift */; };
+		C00000000000000000000010 /* Adapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000009 /* Adapter.swift */; };
+		C00000000000000000000011 /* DHCP.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000031 /* DHCP.swift */; };
+		C00000000000000000000012 /* com.VirtualNetworkAdapter.NetworkService.plist in Embed Launch Daemon */ = {isa = PBXBuildFile; fileRef = C00000000000000000000004 /* com.VirtualNetworkAdapter.NetworkService.plist */; };
+		C00000000000000000000013 /* NetworkHelper in Embed Network Helper */ = {isa = PBXBuildFile; fileRef = C00000000000000000000005 /* NetworkHelper */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
 /* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C00000000000000000000021 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A00000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C00000000000000000000017;
+			remoteInfo = NetworkHelper;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		C00000000000000000000015 /* Embed Network Helper */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 6;
+			files = (
+				C00000000000000000000013 /* NetworkHelper in Embed Network Helper */,
+			);
+			name = "Embed Network Helper";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C00000000000000000000016 /* Embed Launch Daemon */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = Contents/Library/LaunchDaemons;
+			dstSubfolderSpec = 1;
+			files = (
+				C00000000000000000000012 /* com.VirtualNetworkAdapter.NetworkService.plist in Embed Launch Daemon */,
+			);
+			name = "Embed Launch Daemon";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		A00000000000000000000008 /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
@@ -54,7 +75,12 @@
 		B00000000000000000000004 /* VirtualNetworkAdapter-dhcp-build1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "VirtualNetworkAdapter-dhcp-build1.png"; sourceTree = "<group>"; };
 		B00000000000000000000005 /* VirtualNetworkAdapter-manual-build1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "VirtualNetworkAdapter-manual-build1.png"; sourceTree = "<group>"; };
 		B00000000000000000000007 /* .gitignore */ = {isa = PBXFileReference; lastKnownFileType = text; path = .gitignore; sourceTree = "<group>"; };
-		B00000000000000000000008 = {isa = PBXFileReference; lastKnownFileType = image.png; path = "VirtualNetworkAdapter-settings-build1.png"; sourceTree = "<group>"; };
+		B00000000000000000000008 /* VirtualNetworkAdapter-settings-build1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "VirtualNetworkAdapter-settings-build1.png"; sourceTree = "<group>"; };
+		C00000000000000000000001 /* NetworkService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkService.swift; sourceTree = "<group>"; };
+		C00000000000000000000002 /* NetworkHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkHelper.swift; sourceTree = "<group>"; };
+		C00000000000000000000003 /* HelperClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HelperClient.swift; sourceTree = "<group>"; };
+		C00000000000000000000004 /* com.VirtualNetworkAdapter.NetworkService.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = com.VirtualNetworkAdapter.NetworkService.plist; sourceTree = "<group>"; };
+		C00000000000000000000005 /* NetworkHelper */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; path = NetworkHelper; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
@@ -72,7 +98,7 @@
 		A00000000000000000000004 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				C00000000000000000000005,
+				C00000000000000000000005 /* NetworkHelper */,
 				A00000000000000000000010 /* VirtualNetworkAdapter.app */,
 			);
 			name = Products;
@@ -81,10 +107,10 @@
 		A00000000000000000000038 /* VirtualNetworkAdapter */ = {
 			isa = PBXGroup;
 			children = (
-				C00000000000000000000001,
-				C00000000000000000000002,
-				C00000000000000000000003,
-				C00000000000000000000004,
+				C00000000000000000000001 /* NetworkService.swift */,
+				C00000000000000000000002 /* NetworkHelper.swift */,
+				C00000000000000000000003 /* HelperClient.swift */,
+				C00000000000000000000004 /* com.VirtualNetworkAdapter.NetworkService.plist */,
 				A00000000000000000000008 /* App.swift */,
 				A00000000000000000000009 /* Adapter.swift */,
 				A00000000000000000000034 /* AppUpdate.swift */,
@@ -104,7 +130,7 @@
 				B00000000000000000000003 /* VirtualNetworkAdapter-active-build1.png */,
 				B00000000000000000000004 /* VirtualNetworkAdapter-dhcp-build1.png */,
 				B00000000000000000000005 /* VirtualNetworkAdapter-manual-build1.png */,
-				B00000000000000000000008,
+				B00000000000000000000008 /* VirtualNetworkAdapter-settings-build1.png */,
 			);
 			path = images;
 			sourceTree = "<group>";
@@ -118,18 +144,33 @@
 			buildPhases = (
 				A00000000000000000000012 /* Sources */,
 				A00000000000000000000028 /* Resources */,
-				C00000000000000000000015,
-				C00000000000000000000016,
+				C00000000000000000000015 /* Embed Network Helper */,
+				C00000000000000000000016 /* Embed Launch Daemon */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				C00000000000000000000022,
+				C00000000000000000000022 /* PBXTargetDependency */,
 			);
 			name = VirtualNetworkAdapter;
 			productName = VirtualNetworkAdapter;
 			productReference = A00000000000000000000010 /* VirtualNetworkAdapter.app */;
 			productType = "com.apple.product-type.application";
+		};
+		C00000000000000000000017 /* NetworkHelper */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C00000000000000000000018 /* Build configuration list for PBXNativeTarget "NetworkHelper" */;
+			buildPhases = (
+				C00000000000000000000014 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NetworkHelper;
+			productName = NetworkHelper;
+			productReference = C00000000000000000000005 /* NetworkHelper */;
+			productType = "com.apple.product-type.tool";
 		};
 /* End PBXNativeTarget section */
 
@@ -153,7 +194,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				C00000000000000000000017,
+				C00000000000000000000017 /* NetworkHelper */,
 				A00000000000000000000005 /* VirtualNetworkAdapter */,
 			);
 		};
@@ -176,8 +217,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C00000000000000000000006,
-				C00000000000000000000007,
+				C00000000000000000000006 /* NetworkService.swift in Sources */,
+				C00000000000000000000007 /* HelperClient.swift in Sources */,
 				A00000000000000000000015 /* App.swift in Sources */,
 				A00000000000000000000016 /* Adapter.swift in Sources */,
 				A00000000000000000000032 /* DHCP.swift in Sources */,
@@ -186,7 +227,26 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		C00000000000000000000014 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C00000000000000000000008 /* NetworkService.swift in Sources */,
+				C00000000000000000000009 /* NetworkHelper.swift in Sources */,
+				C00000000000000000000010 /* Adapter.swift in Sources */,
+				C00000000000000000000011 /* DHCP.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C00000000000000000000022 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C00000000000000000000017 /* NetworkHelper */;
+			targetProxy = C00000000000000000000021 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		A00000000000000000000006 /* Debug */ = {
@@ -309,9 +369,11 @@
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CLANG_ENABLE_OBJC_WEAK = YES;
 				CODE_SIGN_IDENTITY = "Apple Development";
-				CODE_SIGN_STYLE = Automatic;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Developer ID Application";
+				CODE_SIGN_STYLE = Manual;
 				DEAD_CODE_STRIPPING = YES;
-				DEVELOPMENT_TEAM = RYPSKH8HG5;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=macosx*]" = RYPSKH8HG5;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
 				MACOSX_DEPLOYMENT_TARGET = 14.6;
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -321,16 +383,62 @@
 		A00000000000000000000014 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CLANG_ENABLE_OBJC_WEAK = YES;
 				CODE_SIGN_IDENTITY = "Apple Development";
-				CODE_SIGN_STYLE = Automatic;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Developer ID Application";
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
+				CODE_SIGN_STYLE = Manual;
 				DEAD_CODE_STRIPPING = YES;
-				DEVELOPMENT_TEAM = RYPSKH8HG5;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=macosx*]" = RYPSKH8HG5;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
 				MACOSX_DEPLOYMENT_TARGET = 14.6;
 				PROVISIONING_PROFILE_SPECIFIER = "";
+			};
+			name = Release;
+		};
+		C00000000000000000000019 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Developer ID Application";
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
+				CODE_SIGN_STYLE = Manual;
+				CREATE_INFOPLIST_SECTION_IN_BINARY = YES;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=macosx*]" = RYPSKH8HG5;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				OTHER_LDFLAGS = "-lpcap";
+				PRODUCT_BUNDLE_IDENTIFIER = com.VirtualNetworkAdapter.NetworkService;
+				PRODUCT_NAME = NetworkHelper;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) NETWORK_HELPER";
+				SWIFT_OBJC_BRIDGING_HEADER = VirtualNetworkAdapter/PacketCapture.h;
+			};
+			name = Debug;
+		};
+		C00000000000000000000020 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Developer ID Application";
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
+				CODE_SIGN_STYLE = Manual;
+				CREATE_INFOPLIST_SECTION_IN_BINARY = YES;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=macosx*]" = RYPSKH8HG5;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				OTHER_LDFLAGS = "-lpcap";
+				PRODUCT_BUNDLE_IDENTIFIER = com.VirtualNetworkAdapter.NetworkService;
+				PRODUCT_NAME = NetworkHelper;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) NETWORK_HELPER";
+				SWIFT_OBJC_BRIDGING_HEADER = VirtualNetworkAdapter/PacketCapture.h;
 			};
 			name = Release;
 		};
@@ -351,6 +459,15 @@
 			buildConfigurations = (
 				A00000000000000000000013 /* Debug */,
 				A00000000000000000000014 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C00000000000000000000018 /* Build configuration list for PBXNativeTarget "NetworkHelper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C00000000000000000000019 /* Debug */,
+				C00000000000000000000020 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

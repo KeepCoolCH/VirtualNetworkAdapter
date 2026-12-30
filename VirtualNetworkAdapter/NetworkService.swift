@@ -6,9 +6,9 @@ protocol NetworkService {
 }
 
 enum ServiceIdentity {
-  static let label = "com.VirtualNetworkAdapter.NetworkHelper"
+  static let label = "com.VirtualNetworkAdapter.NetworkService"
   static func requirement(_ identifier: String) -> String {
-    #"anchor apple generic and identifier "\#(identifier)" and certificate leaf[subject.OU] = "RYPSKH8HG5" and !(entitlement["com.apple.security.get-task-allow"] exists)"#
+    #"anchor apple generic and identifier "\#(identifier)" and certificate leaf[field.1.2.840.113635.100.6.1.13] exists and certificate leaf[subject.OU] = "RYPSKH8HG5" and !(entitlement["com.apple.security.get-task-allow"] exists)"#
   }
 }
 

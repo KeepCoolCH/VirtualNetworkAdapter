@@ -56,7 +56,7 @@ xcodebuild -project VirtualNetworkAdapter.xcodeproj -target VirtualNetworkAdapte
 open build/Debug/VirtualNetworkAdapter.app
 ```
 
-The local Debug build uses administrator prompts. The optional network service requires a signed Release app and matching helper. Both check the signing team and identifier of their XPC peer. If you maintain a fork, update the signing configuration and the team in `NetworkService.swift` for your own builds.
+The local Debug build uses administrator prompts. The optional network service requires a Developer ID Application signed Release app and matching helper. Keep the app ID `com.VirtualNetworkAdapter` and service ID `com.VirtualNetworkAdapter.NetworkService` fixed across releases. Change only the version and build numbers for updates. Both check the signing team and identifier of their XPC peer. If you maintain a fork, update the signing configuration and the team in `NetworkService.swift` for your own builds.
 
 ## Setup
 
